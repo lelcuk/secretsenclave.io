@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 72" role="img" aria-label="Secrets Enclave">
+  <title>Secrets Enclave</title>
+  <g transform="translate(6 6)">
+    <path d="M30 2 L56 12 V32 C56 47 45 57 30 62 C15 57 4 47 4 32 V12 Z" fill="#1f3a5f"/>
+    <path d="M30 8 L50 16 V32 C50 43 42 51 30 55 C18 51 10 43 10 32 V16 Z" fill="#2f6fdb"/>
+    <circle cx="30" cy="28" r="7" fill="#ffffff"/>
+    <path d="M26.5 32 H33.5 L35 44 H25 Z" fill="#ffffff"/>
+  </g>
+  <text x="76" y="34" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f3a5f">Secrets</text>
+  <text x="76" y="60" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#2f6fdb">Enclave</text>
+</svg>
